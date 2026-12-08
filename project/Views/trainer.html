@@ -1,0 +1,22 @@
+<h2>Data Personal Trainers</h2>
+<form method="POST" action="index.php?page=trainers">
+    <input type="hidden" name="action" value="{{form_action}}">
+    <input type="hidden" name="id" value="{{id}}">
+    <input type="text" name="trainer_name" placeholder="Nama Trainer" value="{{trainer_name}}" required>
+    <input type="text" name="specialty" placeholder="Spesialisasi (cth: Cardio)" value="{{specialty}}" required>
+    <button type="submit">{{btn_label}}</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nama Trainer</th>
+            <th>Spesialisasi</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{table_rows}}
+    </tbody>
+</table>

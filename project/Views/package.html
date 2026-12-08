@@ -1,0 +1,24 @@
+<h2>Data Packages (Paket Gym)</h2>
+<form method="POST" action="index.php?page=packages">
+    <input type="hidden" name="action" value="{{form_action}}">
+    <input type="hidden" name="id" value="{{id}}">
+    <input type="text" name="package_name" placeholder="Nama Paket (cth: Gold)" value="{{package_name}}" required>
+    <input type="number" name="price" placeholder="Harga (Rp)" value="{{price}}" required>
+    <input type="number" name="duration_days" placeholder="Durasi (Hari)" value="{{duration_days}}" required>
+    <button type="submit">{{btn_label}}</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nama Paket</th>
+            <th>Harga</th>
+            <th>Durasi</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{table_rows}}
+    </tbody>
+</table>

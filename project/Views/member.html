@@ -1,0 +1,24 @@
+<h2>Data Members</h2>
+<form method="POST" action="index.php?page=members">
+    <input type="hidden" name="action" value="{{form_action}}">
+    <input type="hidden" name="id" value="{{id}}">
+    <input type="text" name="name" placeholder="Nama Member" value="{{name}}" required>
+    <input type="text" name="phone" placeholder="No. Telepon" value="{{phone}}" required>
+    <input type="date" name="join_date" value="{{join_date}}" required>
+    <button type="submit">{{btn_label}}</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nama Member</th>
+            <th>Telepon</th>
+            <th>Tanggal Gabung</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{table_rows}}
+    </tbody>
+</table>

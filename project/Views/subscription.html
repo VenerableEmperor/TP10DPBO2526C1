@@ -1,0 +1,40 @@
+<h2>Data Subscriptions (Membership Aktif)</h2>
+<form method="POST" action="index.php?page=subscriptions">
+    <input type="hidden" name="action" value="{{form_action}}">
+    <input type="hidden" name="id" value="{{id}}">
+    <select name="member_id" required>
+        <option value="">-- Pilih Member --</option>
+        {{member_options}}
+    </select>
+    <select name="package_id" required>
+        <option value="">-- Pilih Paket --</option>
+        {{package_options}}
+    </select>
+    <select name="trainer_id" required>
+        <option value="">-- Pilih Trainer --</option>
+        {{trainer_options}}
+    </select>
+    <input type="date" name="start_date" value="{{start_date}}" required>
+    <select name="status" required>
+        <option value="Active" {{sel_active}}>Active</option>
+        <option value="Expired" {{sel_expired}}>Expired</option>
+    </select>
+    <button type="submit">{{btn_label}}</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Member</th>
+            <th>Paket</th>
+            <th>Trainer</th>
+            <th>Tanggal Mulai</th>
+            <th>Status</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{table_rows}}
+    </tbody>
+</table>
